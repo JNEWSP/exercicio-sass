@@ -1,0 +1,8 @@
+// Ajusta cor (clara ou escura)
+@function ajustar-cor($cor, $perc: 8%, $modo: 'lighten') {
+  @if $modo == 'lighten' {
+    @return lighten($cor, $perc);
+  } @else {
+    @return darken($cor, $perc);
+  }
+}

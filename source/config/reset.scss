@@ -1,0 +1,27 @@
+@use 'variaveis' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $fonte;
+}
+
+body {
+  background: $fundo;
+  color: #222;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+h1, h2, h4 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: $lg;
+  text-align: center;
+  color: $principal;
+}

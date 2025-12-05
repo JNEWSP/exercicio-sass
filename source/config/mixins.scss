@@ -1,0 +1,26 @@
+// Flex rápido
+@mixin flex($jc: center, $ai: center) {
+  display: flex;
+  justify-content: $jc;
+  align-items: $ai;
+}
+
+// Botão clean
+@mixin botao($bg: $secundaria, $hover: lighten($bg, 8%)) {
+  background: $bg;
+  color: #fff;
+  padding: 12px 0;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  transition: background 0.3s, transform 0.2s;
+
+  &:hover {
+    background: $hover;
+    transform: scale(1.03);
+  }
+}

@@ -1,0 +1,38 @@
+@use '../config' as *;
+
+header {
+  background: $principal;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+  .container {
+    @include flex(space-between, center);
+    padding: $sm 0;
+  }
+
+  h1 {
+    color: $texto;
+    font-size: 30px;
+    letter-spacing: 1px;
+  }
+
+  .menu {
+    @include flex;
+    gap: $md;
+
+    a {
+      color: $texto;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.5px;
+      transition: opacity 0.3s;
+
+      &:hover {
+        opacity: 0.75;
+      }
+    }
+  }
+}
